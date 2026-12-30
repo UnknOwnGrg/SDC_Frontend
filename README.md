@@ -459,7 +459,7 @@ git clone <repository-url>
 ### Step 2: Navigate into the project
 
 ```bash
-cd my-react-app
+cd frontend
 ```
 
 ### Step 3: Install dependencies
